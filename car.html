@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gujarat One Way Taxi - Premium Intercity Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-secondary-container": "#745c00",
+                        "secondary": "#735c00",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-surface": "#111c2d",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#e7eeff",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "secondary-fixed-dim": "#e9c349",
+                        "secondary-fixed": "#ffe088",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#fffeff",
+                        "surface": "#f9f9ff",
+                        "primary": "#0055ce",
+                        "surface-container-high": "#dee8ff",
+                        "surface-bright": "#f9f9ff",
+                        "primary-container": "#0a6cff",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#737678",
+                        "surface-tint": "#0056d1",
+                        "surface-variant": "#d8e3fb",
+                        "background": "#f9f9ff",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "inverse-surface": "#263143",
+                        "surface-container-highest": "#d8e3fb",
+                        "primary-fixed": "#dae2ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#001847",
+                        "on-surface-variant": "#424655",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-container": "#fffeff",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#111c2d",
+                        "on-tertiary-fixed": "#191c1e",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-primary-fixed-variant": "#0040a0",
+                        "secondary-container": "#fed65b",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#b2c5ff",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f0f3ff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#5a5d5f",
+                        "outline": "#727787",
+                        "outline-variant": "#c2c6d8",
+                        "whatsapp": "#25D366"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "24px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "margin-desktop": "40px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "section-py": "80px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "title-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "title-lg": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 4px 30px rgba(0, 85, 206, 0.05);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .premium-input {
+            background-color: #F8FAFC;
+            border: 1px solid rgba(194, 198, 216, 0.5);
+            transition: all 0.3s ease;
+        }
+        .premium-input:focus-within {
+            border-color: #0055ce;
+            box-shadow: 0 0 0 2px rgba(0, 85, 206, 0.1);
+        }
+        .btn-primary {
+            background-color: #0055ce;
+            color: white;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary:hover {
+            box-shadow: inset 0 0 20px rgba(255, 224, 136, 0.3);
+            transform: translateY(-1px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #0055ce, #0a6cff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pt-[80px]">
+<!-- TopNavBar component -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-white/20 dark:border-white/10 shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-4 md:px-margin-desktop px-margin-mobile">
+<div class="text-headline-md font-headline-md font-bold text-primary tracking-tight">
+                Gujarat One Way Taxi
+            </div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-primary border-b-2 border-primary pb-1 text-label-bold font-label-bold" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-bold font-label-bold hover:bg-primary/5 transition-all duration-300 px-2 py-1 rounded" href="#fleet">Fleet</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-bold font-label-bold hover:bg-primary/5 transition-all duration-300 px-2 py-1 rounded" href="#routes">Our Routes</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-bold font-label-bold hover:bg-primary/5 transition-all duration-300 px-2 py-1 rounded" href="#about">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-label-bold font-label-bold hover:bg-primary/5 transition-all duration-300 px-2 py-1 rounded" href="#contact">Contact</a>
+</div>
+<!-- Actions -->
+<div class="hidden md:flex items-center space-x-4">
+<a class="flex items-center space-x-2 bg-white border border-primary text-primary px-4 py-2 rounded-lg text-label-bold font-label-bold hover:bg-primary/5 transition-all scale-95 transition-transform duration-200" href="tel:+91">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Now</span>
+</a>
+<a class="flex items-center space-x-2 bg-[#25D366] text-white px-4 py-2 rounded-lg text-label-bold font-label-bold hover:opacity-90 transition-all scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</a>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-on-surface-variant p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center pt-8 pb-16">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full" data-alt="A pristine white premium SUV, specifically a Toyota Innova Crysta, driving smoothly on a modern, well-paved Indian highway under a clear, bright blue sky. The lighting is sunny and optimistic, reflecting off the polished glass and white exterior, evoking a sense of luxury, safety, and comfortable intercity travel in Gujarat. The composition is dynamic, capturing the essence of reliable premium transport." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvzgzH_Nz8gFmV6J7ArO1d3oeaaysY7m1-8qUFrlP5bPeOMWHi5jFgb5-u7ou6J4oL9bDyUfDhO6iI3RaRrTyn1bPRAznLdfQTUY8VPH398eFw9kPyTX7BVaOeLfJme9jJ2xzlh0VhqVVAfq7kAm4DlzvKS1grwUsalZmD-vK7T-Jco5BMljlmzo-yAbp64QC0STDqndyy0lEtDxDw7P04Vi-ZDsMglRR12cW1uY9MMEkVAVUdj8Mg5A')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop md:px-margin-desktop px-margin-mobile relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Hero Content -->
+<div class="col-span-1 lg:col-span-6 space-y-6">
+<div class="inline-flex items-center space-x-2 bg-secondary/10 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-secondary text-sm">star</span>
+<span class="text-label-bold font-label-bold text-secondary">★★★★★ 5000+ Happy Customers</span>
+</div>
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-on-surface">
+                    Travel Across Gujarat with <span class="text-gradient">Safe &amp; Affordable</span> One Way Taxi
+                </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-lg">
+                    Book reliable taxi services across Gujarat with professional drivers, transparent pricing, comfortable vehicles, and 24×7 customer support.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="btn-primary px-6 py-3 rounded-lg text-label-bold font-label-bold flex items-center space-x-2">
+<span>Book Now</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button class="bg-[#25D366] text-white px-6 py-3 rounded-lg text-label-bold font-label-bold flex items-center space-x-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp Booking</span>
+</button>
+<button class="bg-white border border-primary text-primary px-6 py-3 rounded-lg text-label-bold font-label-bold flex items-center space-x-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Call Now</span>
+</button>
+</div>
+</div>
+<!-- Booking Form Glassmorphism -->
+<div class="col-span-1 lg:col-span-6 lg:ml-auto w-full max-w-md mt-12 lg:mt-0">
+<div class="glass-panel rounded-card p-6 md:p-8">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-6 border-b border-outline-variant/30 pb-4">Book Your Ride</h3>
+<form class="space-y-4">
+<!-- Trip Type -->
+<div class="flex space-x-2 overflow-x-auto pb-2 mb-4 scrollbar-hide">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="trip_type" type="radio"/>
+<div class="px-4 py-2 rounded-full border border-primary text-primary peer-checked:bg-primary peer-checked:text-white text-label-bold font-label-bold whitespace-nowrap transition-colors">One Way</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="trip_type" type="radio"/>
+<div class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary text-label-bold font-label-bold whitespace-nowrap transition-colors">Round Trip</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="trip_type" type="radio"/>
+<div class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary text-label-bold font-label-bold whitespace-nowrap transition-colors">Airport</div>
+</label>
+</div>
+<!-- Locations -->
+<div class="space-y-3 relative">
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">my_location</span>
+<div class="flex-1">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Pickup Location</label>
+<input class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0" placeholder="Enter city or airport" type="text"/>
+</div>
+</div>
+<!-- Swap Icon -->
+<div class="absolute right-4 top-[40%] -translate-y-1/2 w-8 h-8 bg-white rounded-full shadow-sm flex items-center justify-center border border-outline-variant z-10 cursor-pointer hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-primary text-[18px]">swap_vert</span>
+</div>
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">location_on</span>
+<div class="flex-1">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Drop Location</label>
+<input class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0" placeholder="Enter destination city" type="text"/>
+</div>
+</div>
+</div>
+<!-- Date & Time -->
+<div class="grid grid-cols-2 gap-3">
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">calendar_today</span>
+<div class="flex-1 overflow-hidden">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Date</label>
+<input class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0" type="date"/>
+</div>
+</div>
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">schedule</span>
+<div class="flex-1 overflow-hidden">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Time</label>
+<input class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0" type="time"/>
+</div>
+</div>
+</div>
+<!-- Vehicle & Contact -->
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">directions_car</span>
+<div class="flex-1">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Vehicle Type</label>
+<select class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0 cursor-pointer">
+<option>Select Vehicle</option>
+<option>Sedan (Dzire/Etios)</option>
+<option>SUV (Ertiga)</option>
+<option>Innova</option>
+<option>Innova Crysta</option>
+</select>
+</div>
+</div>
+<div class="premium-input rounded-lg flex items-center px-3 py-1">
+<span class="material-symbols-outlined text-primary mr-2 text-[20px]">call</span>
+<div class="flex-1">
+<label class="text-[10px] uppercase tracking-wider font-label-bold text-on-surface-variant">Mobile Number</label>
+<input class="w-full bg-transparent border-none p-0 text-body-md font-body-md text-on-surface focus:ring-0" placeholder="+91" type="tel"/>
+</div>
+</div>
+<button class="w-full btn-primary py-4 rounded-lg text-label-bold font-label-bold text-lg mt-4 shadow-md" type="button">
+                            Get Instant Fare Estimate
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-py bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop md:px-margin-desktop px-margin-mobile">
+<div class="text-center mb-12">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-4">Our Premium Services</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Comprehensive travel solutions designed for comfort, reliability, and peace of mind across Gujarat.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card -->
+<div class="bg-white p-6 rounded-card border border-outline-variant/30 hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">route</span>
+</div>
+<h3 class="text-title-lg font-title-lg text-on-surface mb-2">One Way Taxi</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Pay only for the distance you travel. Perfect for intercity drops with no return fare charges.</p>
+</div>
+<div class="bg-white p-6 rounded-card border border-outline-variant/30 hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">flight_takeoff</span>
+</div>
+<h3 class="text-title-lg font-title-lg text-on-surface mb-2">Airport Transfer</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Punctual pickups and drops for Ahmedabad International Airport and other regional airports.</p>
+</div>
+<div class="bg-white p-6 rounded-card border border-outline-variant/30 hover:shadow-lg transition-shadow duration-300 group">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">business_center</span>
+</div>
+<h3 class="text-title-lg font-title-lg text-on-surface mb-2">Corporate Travel</h3>
+<p class="text-body-md font-body-md text-on-surface-variant">Professional chauffeurs and premium vehicles for business meetings and corporate events.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Fleet Section -->
+<section class="py-section-py bg-white" id="fleet">
+<div class="max-w-container-max mx-auto px-margin-desktop md:px-margin-desktop px-margin-mobile">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div class="max-w-2xl">
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-4">Our Premium Fleet</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Well-maintained, air-conditioned vehicles for every travel need, from solo trips to family vacations.</p>
+</div>
+<div class="mt-4 md:mt-0">
+<button class="text-primary text-label-bold font-label-bold flex items-center space-x-1 hover:underline">
+<span>View Pricing</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Fleet Card 1 -->
+<div class="glass-card rounded-card overflow-hidden border border-outline-variant/30 relative group">
+<div class="absolute top-4 right-4 bg-secondary/10 text-secondary px-3 py-1 rounded-full text-label-bold font-label-bold z-10">
+                        Popular Choice
+                    </div>
+<div class="h-64 relative bg-surface-container flex items-center justify-center overflow-hidden p-6">
+<div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent z-0"></div>
+<img class="object-contain w-full h-full relative z-10 group-hover:scale-105 transition-transform duration-500" data-alt="A clean, white Suzuki Ertiga SUV presented in a studio setting with bright, soft white lighting highlighting its sleek lines. The vehicle looks spacious and family-friendly, representing comfortable group travel in a modern glassmorphism UI context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF_nt5pR5UUQ_mLWcxNZOCPn4duCzyx0-IyzsCegFwmHIZqUskUC-kbDfOOJxRHN8IK-nGGORHS0JPQdOsP4ZLskEEXWBc6BSH5uRbhI8WQJ1_q--avpY7OkxgsqqmGi58dtS6eb-tqFwOgof0RbzkS2nK7HpZ-nAl5LpjhJnRrq2zVHtFd7X0fJVzb-X7cMHIUV3hAQJwZ_aRTvuwSzD4nCSSauhXucLQ1Sw2yGsGdahMiKWpimJ2hQ"/>
+</div>
+<div class="p-6 bg-white relative z-20">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-1">SUV (Ertiga)</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4">Ideal for small families and group trips.</p>
+<div class="flex items-center space-x-6 mb-6 text-on-surface-variant">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-label-sm font-label-sm">6 Seats</span>
+</div>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">ac_unit</span>
+<span class="text-label-sm font-label-sm">AC</span>
+</div>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">luggage</span>
+<span class="text-label-sm font-label-sm">3 Bags</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Starting from</span>
+<span class="text-title-lg font-title-lg text-primary">₹13/km</span>
+</div>
+<button class="btn-primary px-4 py-2 rounded-lg text-label-bold font-label-bold">Book SUV</button>
+</div>
+</div>
+</div>
+<!-- Fleet Card 2 -->
+<div class="glass-card rounded-card overflow-hidden border border-outline-variant/30 relative group">
+<div class="absolute top-4 right-4 bg-secondary/10 text-secondary px-3 py-1 rounded-full text-label-bold font-label-bold z-10">
+                        Luxury
+                    </div>
+<div class="h-64 relative bg-surface-container flex items-center justify-center overflow-hidden p-6">
+<div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent z-0"></div>
+<img class="object-contain w-full h-full relative z-10 group-hover:scale-105 transition-transform duration-500" data-alt="A premium white Toyota Innova Crysta shown from a slightly angled front perspective in a pristine white studio environment. The vehicle exudes luxury and spaciousness, ideal for high-end intercity travel, with reflections emphasizing its polished exterior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-NFyfXpO-7Na_E6j4DGqsmb80XP2TVodu-my3_sGnJYHFkczGhFK2zkg7lMEf53Spm01TL5YbqfQKyb2yyuVADAT8QLv-o2NJjmqz_RO9EscObkyJXyXfB0MXcLLk5OegWGIDUR3zvonty314dwyvGZ_yZNN3KcfKRD1DbR1CbNUOP_JjR0dk3Q5Lja4a6lJdhZ52Q-GXtUbJG_sUuKBeGXCsC2q94YL7vtZmmmnHeJW9QeVzujnTZw"/>
+</div>
+<div class="p-6 bg-white relative z-20">
+<h3 class="text-headline-md font-headline-md text-on-surface mb-1">Toyota Innova Crysta</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4">Premium interior for maximum comfort on long routes.</p>
+<div class="flex items-center space-x-6 mb-6 text-on-surface-variant">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">person</span>
+<span class="text-label-sm font-label-sm">7 Seats</span>
+</div>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">ac_unit</span>
+<span class="text-label-sm font-label-sm">AC</span>
+</div>
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[20px]">airline_seat_recline_extra</span>
+<span class="text-label-sm font-label-sm">Premium Seats</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm font-label-sm text-on-surface-variant block">Starting from</span>
+<span class="text-title-lg font-title-lg text-primary">₹18/km</span>
+</div>
+<button class="btn-primary px-4 py-2 rounded-lg text-label-bold font-label-bold">Book Crysta</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-section-py bg-surface-container-low relative overflow-hidden">
+<!-- Abstract Background element -->
+<div class="absolute -right-64 -top-64 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop md:px-margin-desktop px-margin-mobile relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-headline-lg font-headline-lg text-on-surface mb-6">Why Choose Gujarat One Way Taxi?</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">We redefine intercity travel with a focus on safety, transparency, and premium customer service.</p>
+<ul class="space-y-4">
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-3">check_circle</span>
+<div>
+<h4 class="text-label-bold font-label-bold text-on-surface">One Way Fare Only</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">No return fare charged. You pay exactly for the drop.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-3">check_circle</span>
+<div>
+<h4 class="text-label-bold font-label-bold text-on-surface">No Hidden Charges</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Tolls, taxes, and driver allowance are transparently communicated.</p>
+</div>
+</li>
+<li class="flex items-start">
+<span class="material-symbols-outlined text-primary mt-1 mr-3">check_circle</span>
+<div>
+<h4 class="text-label-bold font-label-bold text-on-surface">Safe Family Travel</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Verified, professional drivers and GPS tracked vehicles for peace of mind.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="bg-white p-8 rounded-card shadow-lg border border-outline-variant/20 relative">
+<div class="absolute -top-4 -left-4 bg-secondary text-white p-3 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-[32px]">shield_person</span>
+</div>
+<h3 class="text-title-lg font-title-lg text-on-surface mb-6 text-center">Transparent Pricing</h3>
+<div class="space-y-0">
+<div class="flex justify-between py-3 border-b border-outline-variant/30">
+<span class="text-body-md font-body-md text-on-surface">Sedan (Dzire/Etios)</span>
+<span class="text-label-bold font-label-bold text-primary">₹11/km</span>
+</div>
+<div class="flex justify-between py-3 border-b border-outline-variant/30">
+<span class="text-body-md font-body-md text-on-surface">SUV (Ertiga/Similar)</span>
+<span class="text-label-bold font-label-bold text-primary">₹13/km</span>
+</div>
+<div class="flex justify-between py-3 border-b border-outline-variant/30">
+<span class="text-body-md font-body-md text-on-surface">Toyota Innova</span>
+<span class="text-label-bold font-label-bold text-primary">₹15/km</span>
+</div>
+<div class="flex justify-between py-3">
+<span class="text-body-md font-body-md text-on-surface">Toyota Innova Crysta</span>
+<span class="text-label-bold font-label-bold text-primary">₹18/km</span>
+</div>
+</div>
+<div class="mt-6 bg-surface p-4 rounded-lg flex items-center space-x-3">
+<span class="material-symbols-outlined text-secondary">info</span>
+<p class="text-label-sm font-label-sm text-on-surface-variant">Minimum 250km billing per day applies. Tolls &amp; Parking extra as actuals.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Component -->
+<footer class="bg-inverse-surface dark:bg-surface-container-highest w-full pt-16 pb-8 border-t border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter md:px-margin-desktop px-margin-mobile">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md text-surface dark:text-on-surface mb-4">
+                    Gujarat One Way Taxi
+                </div>
+<p class="text-body-md font-body-md text-surface-variant/80 mb-6">
+                    Premium Intercity Travel Services across Gujarat. Safe, reliable, and affordable.
+                </p>
+<div class="flex space-x-4">
+<a class="text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+<a class="text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<!-- Links Columns -->
+<div class="col-span-1">
+<h4 class="text-label-bold font-label-bold text-surface mb-4">Services</h4>
+<ul class="space-y-2">
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">One Way Routes</a></li>
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Airport Transfers</a></li>
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Corporate Tie-ups</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-label-bold font-label-bold text-surface mb-4">Company</h4>
+<ul class="space-y-2">
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">About Us</a></li>
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Contact</a></li>
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-label-bold font-label-bold text-surface mb-4">Legal</h4>
+<ul class="space-y-2">
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Privacy Policy</a></li>
+<li><a class="text-body-md font-body-md text-surface-variant/80 hover:text-secondary-fixed transition-colors hover:opacity-80 transition-opacity block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<!-- Copyright Row -->
+<div class="col-span-1 md:col-span-4 border-t border-outline-variant/20 pt-8 mt-8 text-center">
+<p class="text-label-sm font-label-sm text-secondary dark:text-secondary-fixed">
+                    © 2024 Gujarat One Way Taxi. Premium Intercity Travel Services.
+                </p>
+<div class="hidden">
+<p>SEO Keywords: Gujarat Taxi Service, One Way Taxi Gujarat, Ahmedabad Taxi, Rajkot outstation cab, Surat airport transfer</p>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
